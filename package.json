@@ -1,1 +1,23 @@
-{"description":"A small, dependency-free web music player frontend. Bring your own backend — see docs/API.md.","devDependencies":{"wrangler":"^4"},"engines":{"node":">=18"},"license":"MIT","name":"swarify","scripts":{"deploy":"wrangler deploy","dev":"wrangler dev","start":"python3 -m http.server 8080 --directory public"},"type":"module","version":"1.0.0"}
+{
+  "name": "swarify",
+  "version": "1.0.0",
+  "description": "A small, dependency-free web music player frontend. Bring your own backend — see docs/API.md.",
+  "homepage": "https://swarify.vishalchavhan.info",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishal-chavhan-1/swarify.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory public",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

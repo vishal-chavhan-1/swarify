@@ -13,6 +13,8 @@ afternoon against a catalogue you have the rights to use.
 
 ![Swarify logo](public/logo.svg)
 
+**Live:** [swarify.vishalchavhan.info](https://swarify.vishalchavhan.info)
+
 ## Features
 
 - Home feed with quick picks and shelves, plus featured playlists
