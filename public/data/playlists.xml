@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Featured playlists shown on Home. Each opens a collection through your
+  backend (op=browse), so `browseId` must be an ID your backend knows.
+  Replace these examples with IDs from your own catalogue.
+-->
+<playlists>
+  <playlist browseId="example-collection-2" name="Trending Today" description="What everyone is playing right now"/>
+  <playlist browseId="example-collection-1" name="Top 50" description="The biggest songs of the week"/>
+  <playlist browseId="example-collection-3" name="Best of Romance" description="Love songs for every mood"/>
+  <playlist browseId="example-collection-4" name="Chartbusters" description="Pop at the top"/>
+</playlists>

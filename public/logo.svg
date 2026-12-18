@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Swarify">
+  <rect width="192" height="192" rx="44" fill="#18181c"/>
+  <g fill="#e06d53">
+    <rect x="36" y="69" width="22" height="54" rx="6"/>
+    <rect x="69" y="49" width="22" height="94" rx="6"/>
+    <rect x="102" y="61" width="22" height="70" rx="6"/>
+    <rect x="135" y="39" width="22" height="114" rx="6"/>
+  </g>
+</svg>

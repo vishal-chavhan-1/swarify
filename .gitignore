@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# environment & secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
+
+# editor noise
+.vscode/
+.idea/

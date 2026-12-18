@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config app="Swarify" version="1.0">
+  <!--
+    Backend endpoints. This repo ships the UI only, so these start empty
+    and the library/playlists work while search and playback stay off.
+
+    Point them at your own backend to enable music (see docs/API.md):
+      <api base="/api/music" stream="/api/stream" lyrics="/api/lyrics"/>
+
+    Never put an API key or secret here: this file is served to visitors.
+  -->
+  <api base="" stream="" lyrics=""/>
+  <cache data="swarify-data-cache-v1" media="swarify-media-cache-v1" storagePrefix="swarify:"/>
+  <limits recent="50" searchHistory="12"/>
+  <themes default="nightfall">
+    <theme id="nightfall" label="Coral"/>
+    <theme id="forest" label="Forest"/>
+  </themes>
+  <moods>
+    <mood id="romance" label="Romance"/>
+    <mood id="party" label="Party"/>
+    <mood id="chill" label="Chill"/>
+    <mood id="workout" label="Workout"/>
+    <mood id="focus" label="Focus"/>
+    <mood id="sad" label="Feels"/>
+    <mood id="devotional" label="Devotional"/>
+    <mood id="throwback" label="Throwback"/>
+  </moods>
+  <!--
+    Collections shown under Moods & Radio. `browseId` is whatever ID your
+    backend understands for op=browse (docs/API.md). Replace these
+    examples with IDs from your own catalogue.
+  -->
+  <collections>
+    <collection browseId="example-collection-1" title="Top 50"/>
+    <collection browseId="example-collection-2" title="Trending Today"/>
+    <collection browseId="example-collection-3" title="Best of Romance"/>
+    <collection browseId="example-collection-4" title="Chartbusters"/>
+  </collections>
+</config>

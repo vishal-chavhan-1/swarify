@@ -1,0 +1,14 @@
+{
+  // Optional: deploy the frontend as Cloudflare Workers static assets.
+  // This publishes public/ only — there is no Worker/API code in this
+  // repo. Add your own backend separately (see docs/API.md) and point
+  // public/config/app-config.xml at it.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "swarify",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- First-visit library: empty likes/recents, starter playlist. -->
+<library version="1">
+  <liked/>
+  <recent/>
+  <playlists>
+    <playlist id="pl-starter" name="My first mix" created="0"/>
+    <!-- Track attributes: id title singer writer composer artwork album mood language year isTrending -->
+  </playlists>
+</library>
