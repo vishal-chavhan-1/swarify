@@ -35,7 +35,7 @@ afternoon against a catalogue you have the rights to use.
 ## Quick start
 
 ```sh
-git clone https://github.com/<your-username>/swarify.git
+git clone https://github.com/vishal-chavhan-1/swarify.git
 cd swarify
 npm start          # serves public/ at http://localhost:8080
 ```
