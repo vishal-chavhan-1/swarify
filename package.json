@@ -12,7 +12,8 @@
   "scripts": {
     "start": "python3 -m http.server 8080 --directory public",
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "test": "node --test test/"
   },
   "devDependencies": {
     "wrangler": "^4"
