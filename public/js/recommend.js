@@ -1,5 +1,21 @@
-// Recommendation engine: weighted similarity + trending blend. Pure functions
-// (no DOM, no network) so they can be unit-tested.
+// Autoplay ranking: weighted similarity + trending blend.
+//
+// Pure functions (no DOM, no network) so the rules can be unit-tested
+// in test/recommend.test.js. player.js gathers candidates (radio,
+// same singer/writer, context search, trending); this module only
+// decides which of them enter the queue and in what order:
+//
+//   1. score every candidate against the seed song (WEIGHTS below),
+//      plus a small session term from recently played songs;
+//   2. if same-language candidates exist, drop other languages
+//      outright — a language drift feels wrong faster than any
+//      singer/mood mismatch;
+//   3. blend ~70% similar with ~30% trending, interleaved;
+//   4. exclude the seed, queued and recently played songs, and
+//      duplicate titles (bracketed suffixes stripped).
+//
+// Playability is NOT checked here; player.js probes candidates via
+// api.js and re-runs buildBatch after removing unplayable songs.
 
 /** How much each shared trait counts toward "similar". Singer weighs most. */
 export const WEIGHTS = { singer: 8, writer: 3, composer: 3, language: 12, mood: 6, genre: 5, tags: 4, title: 2, album: 3, era: 2, related: 3 };
