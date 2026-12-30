@@ -111,6 +111,23 @@ docs/API.md             the backend contract
 wrangler.jsonc          optional Cloudflare static-assets deploy
 ```
 
+
+## Architecture
+
+Plain HTML/CSS and ES modules, no framework and no build step — the whole app is readable in one sitting and deployable to any static host. `app.js` renders views, `player.js` owns the audio element and queue, `api.js` is the only network-facing module, `store.js` keeps the library on-device, and `recommend.js` ranks autoplay candidates as pure functions. Full notes, including the trade-offs of going framework-free, are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## How autoplay works
+
+When the queue runs low, the player gathers candidates (radio, same singer, same writer, language+mood context, trending) and ranks them in `recommend.js` with fixed weights — language counts most (12), then singer (8) and mood (6) — so autoplay stays in the same language and vibe instead of drifting. Each batch blends about 70% similar songs with 30% trending, excludes anything queued or recently played, and only queues tracks verified playable by a one-byte range probe. The ranking rules are pinned down by unit tests:
+
+```sh
+npm test   # node:test, nothing to install
+```
+
+## Limitations
+
+Swarify is a personal portfolio project. This repo contains no music, no catalogue integration and no API keys, and it does not host or distribute songs — playback needs a backend you run yourself (see [docs/API.md](docs/API.md)) serving content you have the rights to use. Autoplay quality depends on the metadata that backend returns.
+
 ## Configuration
 
 Everything user-facing is in `public/config/app-config.xml`: backend
